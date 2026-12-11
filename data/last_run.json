@@ -1,9 +1,9 @@
 {
-  "report_date": "2026-12-11",
-  "fetched_papers": 26,
+  "report_date": "2026-12-12",
+  "fetched_papers": 0,
   "removed_duplicates": 0,
   "dedup_lookback_days": 15,
-  "papers": 26,
+  "papers": 0,
   "email_sent": true,
-  "generated_at": "2026-12-10T16:28:29.177483+00:00"
+  "generated_at": "2026-12-11T17:44:08.421980+00:00"
 }
