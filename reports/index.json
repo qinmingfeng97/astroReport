@@ -1,6 +1,41 @@
 {
   "reports": [
     {
+      "date": "2026-12-29",
+      "title": "astroReport 日报 2026-12-29",
+      "guid": "astroreport-2026-12-29",
+      "created_at": "2026-12-29T09:11:58.422627+00:00",
+      "expire_at": "2027-01-03T09:11:58.422627+00:00",
+      "report_path": "reports/2026-12-29.md",
+      "digest_path": "reports/2026-12-29.digest.md",
+      "report_url": "https://github.com/qinmingfeng97/astroReport/blob/main/reports/2026-12-29.md",
+      "digest_summary": "今日文献已更新。以下为自动生成的精简摘要。",
+      "paper_links": [
+        "https://arxiv.org/abs/2612.45308v1",
+        "https://arxiv.org/abs/2612.45298v1",
+        "https://arxiv.org/abs/2612.45278v1",
+        "https://arxiv.org/abs/2612.45131v1",
+        "https://arxiv.org/abs/2612.45095v1",
+        "https://arxiv.org/abs/2612.45066v1",
+        "https://arxiv.org/abs/2612.45008v1",
+        "https://arxiv.org/abs/2612.44841v1",
+        "https://arxiv.org/abs/2612.44825v1",
+        "https://arxiv.org/abs/2612.44780v1",
+        "https://arxiv.org/abs/2612.44713v1",
+        "https://arxiv.org/abs/2612.44686v1",
+        "https://arxiv.org/abs/2612.44594v1",
+        "https://arxiv.org/abs/2612.44454v1",
+        "https://arxiv.org/abs/2612.44396v1",
+        "https://arxiv.org/abs/2612.44364v1",
+        "https://arxiv.org/abs/2612.44274v1",
+        "https://arxiv.org/abs/2612.44251v1",
+        "https://arxiv.org/abs/2612.44043v1",
+        "https://arxiv.org/abs/2612.44035v1",
+        "https://arxiv.org/abs/2612.44023v1",
+        "https://arxiv.org/abs/2612.43983v1"
+      ]
+    },
+    {
       "date": "2026-12-28",
       "title": "astroReport 日报 2026-12-28",
       "guid": "astroreport-2026-12-28",
